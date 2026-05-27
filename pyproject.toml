@@ -1,0 +1,10 @@
+[project]
+name = "watchy"
+version = "0.1.0"
+description = "A little desktop pet companion for Linux / X11"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "pillow>=12.2.0",
+    "pygame>=2.6.1",
+]
